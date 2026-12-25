@@ -250,4 +250,4 @@ scripts/lint_text path/to/answer.md
 
 哪句东北话让普通话用户看懵了，哪个类比把技术机制讲歪了，或者哪个回答看着顺却偷偷丢了条件，都欢迎提。真实 case 尤其有用。Codex、Claude Code 和其他 agent 跑出来不一样，也可以把对照结果交上来。
 
-怎么交见 [CONTRIBUTING.md](CONTRIBUTING.md)。代码和 skills 用 [MIT License](LICENSE)。
+怎么交见 [CONTRIBUTING.md](CONTRIBUTING.md)。代码和 skills 用 [MITNC-1.0 License](LICENSE)。
